@@ -11,8 +11,8 @@ window.PORTFOLIO = {
     github: "MetehanQF",
     linkedin: "https://www.linkedin.com/in/metehan-%C3%B6zt%C3%BCrk/",
     linkedinLabel: "linkedin.com/in/metehan-öztürk",
-    // Leave empty to hide. Example: "name@example.com"
-    email: "",
+    // Leave empty to hide.
+    email: "metehanozturk468@gmail.com",
     // Path to a CV PDF per language, e.g. "assets/cv/Metehan_Ozturk_CV_EN.pdf". Empty hides the button.
     cv: { en: "", tr: "" },
     // Shown until the live GitHub count loads.
