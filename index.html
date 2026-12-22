@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metehan Öztürk — Electrical &amp; Electronics Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Metehan Öztürk, Electrical &amp; Electronics Engineering student in İstanbul: embedded systems, FPGA, industrial automation, RF and self-hosted software projects.">
+  <meta name="author" content="Metehan Öztürk">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0a10" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://metehanqf.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://metehanqf.github.io/">
+  <meta property="og:title" content="Metehan Öztürk — Electrical &amp; Electronics Engineering Portfolio">
+  <meta property="og:description" content="Embedded systems, FPGA, industrial automation and RF projects — designed, built, measured and documented.">
+  <meta property="og:image" content="https://metehanqf.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    // Apply a saved or requested theme before first paint to avoid a flash.
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var theme = new URLSearchParams(location.search).get('theme');
+      if (theme !== 'light' && theme !== 'dark') {
+        try { theme = localStorage.getItem('theme'); } catch (e) { theme = null; }
+      }
+      if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Metehan Öztürk">
+        <img src="assets/img/logo.webp" alt="" width="34" height="34">
+        <span>Metehan Öztürk</span>
+      </a>
+
+      <nav class="nav__links" id="nav-links" data-i18n-attr="aria-label:nav.primary" aria-label="Primary">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#software" data-i18n="nav.software">Software</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
+          <button type="button" data-lang="tr" aria-pressed="false" lang="tr">TR</button>
+          <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button type="button" class="icon-btn nav__menu" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-i18n-attr="aria-label:nav.menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <div class="hero__id">
+            <img class="avatar" src="assets/img/avatar.webp" alt="Metehan Öztürk" width="64" height="64">
+            <div>
+              <p class="eyebrow" data-i18n="hero.role">Electrical &amp; Electronics Engineering Student</p>
+              <p class="hero__loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span data-i18n="hero.location">İstanbul, Türkiye</span>
+              </p>
+            </div>
+          </div>
+          <h1 class="hero__title">Metehan Öztürk</h1>
+          <p class="hero__lead" data-i18n="hero.lead">I build complete systems where hardware meets software — microcontroller firmware, FPGA logic, analog and RF circuits, and industrial control — and I document what fails as carefully as what works.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">
+              <span data-i18n="hero.cta">View projects</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></svg>
+            </a>
+            <a class="btn" href="https://github.com/MetehanQF" target="_blank" rel="noopener" data-gh-profile>
+              <svg class="fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/metehan-%C3%B6zt%C3%BCrk/" target="_blank" rel="noopener" data-linkedin>
+              <svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn" href="#" data-cv hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              <span data-i18n="contact.cv">Download CV</span>
+            </a>
+          </div>
+          <ul class="focus-list" id="focus-list"></ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="scope">
+            <div class="scope__bar">
+              <span class="scope__ch" style="--c: var(--ch1)">CH1 5.00V</span>
+              <span class="scope__ch" style="--c: var(--ch2)">CH2 2.00V</span>
+              <span class="scope__time">250µs/div</span>
+              <span class="scope__run">RUN</span>
+            </div>
+            <svg class="scope__screen" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid meet">
+              <g id="scope-grid"></g>
+              <g class="trace-move"><path class="trace trace--1" id="trace-1"/></g>
+              <g class="trace-move"><path class="trace trace--2" id="trace-2"/></g>
+              <text class="scope__label" x="10" y="20">1 ▸</text>
+              <text class="scope__label scope__label--2" x="10" y="146">2 ▸</text>
+            </svg>
+            <div class="scope__readouts">
+              <div class="readout"><span data-i18n="scope.hw">HW projects</span><strong data-readout="hw">08</strong></div>
+              <div class="readout"><span data-i18n="scope.sw">SW projects</span><strong data-readout="sw">08</strong></div>
+              <div class="readout"><span data-i18n="scope.repos">Public repos</span><strong data-readout="repos">19</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="kicker" data-i18n="projects.kicker">01 — Engineering</p>
+          <h2 class="section__title" id="projects-title" data-i18n="projects.title">Engineering projects</h2>
+          <p class="section__sub" data-i18n="projects.sub">Hardware, firmware and measurement — each project designed, built, tested and documented end to end.</p>
+        </header>
+        <div class="filters" id="filters" role="group" data-i18n-attr="aria-label:filter.label" aria-label="Filter projects by area"></div>
+        <div class="grid grid--projects" id="project-grid">
+          <noscript>
+            <p>This page needs JavaScript to list the projects. All of them are on <a href="https://github.com/MetehanQF?tab=repositories">GitHub</a>.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Software -->
+    <section class="section section--alt" id="software" aria-labelledby="software-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="kicker" data-i18n="software.kicker">02 — Software &amp; home lab</p>
+          <h2 class="section__title" id="software-title" data-i18n="software.title">Software &amp; home lab</h2>
+          <p class="section__sub" data-i18n="software.sub">A self-hosted Raspberry Pi and Linux environment I run every day.</p>
+        </header>
+        <div class="grid grid--software" id="software-grid"></div>
+
+        <div class="more" id="more" hidden>
+          <h3 class="more__title" data-i18n="more.title">More on GitHub</h3>
+          <p class="more__sub" data-i18n="more.sub">Repositories added since this page was last curated.</p>
+          <div class="repo-list" id="repo-list"></div>
+        </div>
+
+        <div class="section__foot">
+          <a class="btn" href="https://github.com/MetehanQF?tab=repositories" target="_blank" rel="noopener">
+            <svg class="fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span data-i18n="software.all">All repositories on GitHub</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="kicker" data-i18n="skills.kicker">03 — Skills</p>
+          <h2 class="section__title" id="skills-title" data-i18n="skills.title">Skills &amp; tools</h2>
+          <p class="section__sub" data-i18n="skills.sub">What I use to design, build and measure.</p>
+        </header>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="kicker" data-i18n="about.kicker">04 — About</p>
+          <h2 class="section__title" id="about-title" data-i18n="about.title">About me</h2>
+        </header>
+        <div class="about">
+          <div class="about__text" id="about-text"></div>
+          <aside class="now">
+            <h3 class="now__title"><span class="pulse" aria-hidden="true"></span><span data-i18n="about.now">Now</span></h3>
+            <ul class="now__list" id="now-list"></ul>
+            <h3 class="now__title" data-i18n="about.interests">Areas of interest</h3>
+            <ul class="interests" id="interests"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact">
+          <p class="kicker kicker--center" data-i18n="contact.kicker">05 — Contact</p>
+          <h2 class="contact__title" id="contact-title" data-i18n="contact.title">Let's connect</h2>
+          <p class="contact__sub" data-i18n="contact.sub">Source code, reports and schematics for every project are on GitHub. For anything else, reach me on LinkedIn.</p>
+          <div class="contact__links" id="contact-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Metehan Öztürk</p>
+      <p>
+        <span data-i18n="footer.built">Plain HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span>
+        · <a href="https://github.com/MetehanQF/MetehanQF.github.io" target="_blank" rel="noopener" data-i18n="footer.source">Site source</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
