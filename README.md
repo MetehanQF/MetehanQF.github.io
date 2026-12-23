@@ -1,7 +1,8 @@
-# metehantech.com
+# portfolio.metehantech.com
 
 Personal portfolio of Metehan Öztürk — Electrical & Electronics Engineering student.
-Live at **https://metehantech.com** (https://metehanqf.github.io redirects there).
+Live at **https://portfolio.metehantech.com** (https://metehanqf.github.io redirects there).
+The front page, https://metehantech.com, is the [MetehanTech portal](https://github.com/MetehanQF/metehantech-portal).
 
 Plain HTML, CSS and JavaScript with no build step, served by GitHub Pages.
 English and Turkish, light and dark theme.
@@ -36,8 +37,8 @@ Public repositories that are not listed in `data.js` (and are not forks) appear 
 
 The page follows the visitor's browser language. To force one, link with a query string:
 
-- English: https://metehantech.com/?lang=en
-- Turkish: https://metehantech.com/?lang=tr
+- English: https://portfolio.metehantech.com/?lang=en
+- Turkish: https://portfolio.metehantech.com/?lang=tr
 
 ## Local preview
 
